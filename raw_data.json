@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Caipi Pasito a Pasito Centro Infantil",
+    "category": "Guardería",
+    "address": "0919, Panamá",
+    "phone": "6580-7676",
+    "website": "",
+    "hours": {
+      "info": "jueves, De 7 a.m. a 5:45 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.5",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Enilsa Sanchez\n1 opinión",
+        "stars": "5",
+        "text": "Excelente experiencia!"
+      },
+      {
+        "name": "Enilsa Sanchez\n1 opinión",
+        "stars": "5",
+        "text": "Excelente experiencia!"
+      },
+      {
+        "name": "Alejandro Vivas\n3 opiniones · 1 foto",
+        "stars": "5",
+        "text": "Excelente atención"
+      },
+      {
+        "name": "Alejandro Vivas\n3 opiniones · 1 foto",
+        "stars": "5",
+        "text": "Excelente atención"
+      },
+      {
+        "name": "alejandra camejo\n2 opiniones",
+        "stars": "5",
+        "text": "🫶🏼 los mejores🫶🏼…"
+      },
+      {
+        "name": "alejandra camejo\n2 opiniones",
+        "stars": "5",
+        "text": "🫶🏼 los mejores🫶🏼…"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets_w2\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-12T04:36:58.484281"
+}

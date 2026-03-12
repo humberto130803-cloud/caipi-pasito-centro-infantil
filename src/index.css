@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #4DACD6;
+  --color-primary-dark: #1A2550;
+  --color-primary-light: #84C9E8;
+  --color-secondary: #6BCB77;
+  --color-secondary-dark: #4CAF58;
+  --color-accent-yellow: #FFD93D;
+  --color-accent-coral: #FF6B6B;
+  --color-accent-purple: #C084FC;
+  --color-surface: #F0F9FF;
+  --color-surface-warm: #FFFBEB;
+
+  --font-heading: 'Fredoka One', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+@layer base {
+  html {
+    background: #1A2550;
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-body);
+    background: #ffffff;
+    color: #1A2550;
+    margin: 0;
+  }
+}
